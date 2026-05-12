@@ -65,18 +65,6 @@ ResAudit/
 └── requirements.txt
 ```
 
-## Citation
-
-```bibtex
-@inproceedings{peng2026resaudit,
-  title={ResAudit: Resource-Aware Smart Contract Vulnerability Detection
-         via Causal Graph Neural Networks on Move},
-  author={Peng, Tian},
-  booktitle={Proc. IEEE BCCA},
-  year={2026}
-}
-```
-
 ## License
 
 MIT License.

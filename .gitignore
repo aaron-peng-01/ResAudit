@@ -1,0 +1,13 @@
+# Generated dataset (64 MB — regenerate with build_s_cpg_dataset.py)
+data/resaudit_dataset.pt
+
+# Generated CSV/JSON (regenerate with extract_functions.py + audit_vulnerabilities.py)
+data/audit_results.csv
+data/audit_results.json
+data/extracted_functions.csv
+
+# Model checkpoints (regenerate with run.py)
+checkpoints/
+
+# Python cache
+__pycache__/

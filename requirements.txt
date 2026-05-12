@@ -1,0 +1,5 @@
+torch>=2.4
+torch_geometric>=2.6
+scikit-learn>=1.5
+numpy>=1.26
+tqdm>=4.66

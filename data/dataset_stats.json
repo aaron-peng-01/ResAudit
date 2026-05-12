@@ -1,0 +1,20 @@
+{
+  "total_functions": 8453,
+  "graphs_built": 7377,
+  "graphs_with_edges": 7377,
+  "graphs_labeled": 2111,
+  "total_nodes": 53306,
+  "total_rle_edges": 347,
+  "total_cae_edges": 90,
+  "total_bse_edges": 114,
+  "total_causal_edges": 551,
+  "total_spurious_edges": 1695064,
+  "label_distribution": {
+    "R1": 864,
+    "R6": 461,
+    "R7": 643,
+    "R5": 328,
+    "R2": 44,
+    "R3": 1
+  }
+}

@@ -8,18 +8,6 @@
 
 **ResAudit** detects vulnerabilities in Move smart contracts (Sui / Aptos / Starcoin) using a causal GNN with a novel Semantic Code Property Graph (S-CPG).
 
-## Key Results
-
-| Metric | ResAudit | GIN Baseline |
-|--------|:--------:|:------------:|
-| Macro-F1 | **0.396** | 0.396 |
-| AUC-ROC | 0.833 | 0.836 |
-| Convergence | **18 epochs** | 38 epochs |
-| Interpretability | Per-class | None |
-
-- Removing resource edges → **14.1% Macro-F1 drop**
-- Source: [github.com/aaron-peng-01/ResAudit](https://github.com/aaron-peng-01/ResAudit)
-
 ## Quick Start
 
 ### 1. Install
